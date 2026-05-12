@@ -1,0 +1,10 @@
+Model,Target,MAE,RMSE,R2
+LSTM,eur_try,1.3239,1.4313,0.8807
+XGBoost,eur_try,9.7589,10.5934,-5.5352
+Random Forest,eur_try,9.9681,10.7871,-5.7764
+LSTM,gold_usd,108.8,164.9037,0.9453
+Random Forest,gold_usd,1035.0304,1252.5018,-2.1571
+XGBoost,gold_usd,1073.2352,1284.5286,-2.3206
+LSTM,usd_try,0.7504,0.8193,0.8954
+Random Forest,usd_try,5.227,5.8089,-4.2565
+XGBoost,usd_try,5.2469,5.8265,-4.2885
